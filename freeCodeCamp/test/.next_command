@@ -380,3 +380,6 @@ rm roboto-bold.woff
 touch client/assets/fonts/roboto-bold.woff
 tocuh client/assets/fonts/roboto-light.woff
 touch client/assets/fonts/roboto-light.woff
+find -name client/assets/fonts
+find -wholename client/assets/fonts
+find client/assets/fonts
