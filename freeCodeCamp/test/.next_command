@@ -227,3 +227,53 @@ ls --color=auto
 cd iamges
 cd images
 ls --color=auto
+header.png website ..
+.. header.png website
+mv header.png website
+mv header.png ..
+../../..
+cd ../../..
+cd projects
+cd project
+cd website
+ls --color=auto
+ls --color=auto -a
+cd iamges
+cd images
+ls --color=auto
+mv website header.png
+ls --color=auto
+move header.png website/..
+mv header.png website/..
+mv header.png ../website
+ls --color=auto ../website
+cd website
+mv header.png ..
+cd..
+cd ..
+ls --color=auto
+mv website header.png
+mv header.png ..
+ls --color=auto
+cd ..
+ls --color=auto
+mv header.png website/..
+mv header.png images
+cd website
+cd images
+ls --color=auto
+mv header.png images
+cd ../..
+ls --color=auto
+cd websites
+cd website
+ls --color=auto
+cd ..
+ls --color=auto
+mv images header.png
+mv hearder.png website/images
+mv header.png website/images
+cd website
+cd images
+ls --color=auto
+mv header.png ..
