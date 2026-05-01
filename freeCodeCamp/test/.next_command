@@ -284,3 +284,4 @@ cd projects
 cd project
 cd ..
 ls --color=auto
+find -name images
