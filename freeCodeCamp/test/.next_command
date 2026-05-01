@@ -204,3 +204,4 @@ ls --color=auto
 mv ssets assets
 ls --color=auto
 cd assets
+mkdir images
