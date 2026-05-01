@@ -44,3 +44,14 @@ ls --color=auto
 cd freeCodeCamp
 pwd freeCodeCamp
 ls --color=auto freeCodeCamp
+cd
+cd test
+cd freeCodeCamp
+cd projects
+cd project
+cd freeCodeCamp
+cd /workspace/project
+ls --color=auto
+cd freeCodeCamp
+ls --color=auto
+cd test
