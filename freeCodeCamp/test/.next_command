@@ -109,3 +109,6 @@ ls --color=auto
 ls --color=auto --help
 ls --color=auto -a
 cd .
+touch bakground.jpg
+touch bcakground.jpg
+touch background.jpg
