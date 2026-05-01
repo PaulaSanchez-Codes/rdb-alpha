@@ -292,3 +292,4 @@ mv footer.jpeg ./vlient/assets/images
 mv images/footer.jpeg ./vlient/assets/images
 mv images/footer.jpeg ./client/assets/images
 find
+rmdir images
