@@ -288,3 +288,6 @@ find -name images
 mv header.png ./client/assets/images
 find -name header.png
 find -name footer.jpeg
+mv footer.jpeg ./vlient/assets/images
+mv images/footer.jpeg ./vlient/assets/images
+mv images/footer.jpeg ./client/assets/images
