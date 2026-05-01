@@ -112,3 +112,9 @@ cd .
 touch bakground.jpg
 touch bcakground.jpg
 touch background.jpg
+ls --color=auto
+rm bcakground.jpg
+ls --color=auto
+rm bakground.jpg
+ls --color=auto
+touch header.png
