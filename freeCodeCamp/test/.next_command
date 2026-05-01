@@ -366,3 +366,15 @@ rmdir fonts
 mkdir client/assets/fonts
 cd ../..
 mkdir client/assets/fonts
+ls --color=auto
+cd fonts
+touch roboto-bold.woff
+ls --color=auto
+rm robto-bold.woff
+rm roboto-bold.woff
+cd website
+cd ..
+touch roboto-bold.woff client/assets/fonts
+ls --color=auto
+rm roboto-bold.woff
+touch client/assets/fonts/roboto-bold.woff
