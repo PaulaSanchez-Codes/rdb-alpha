@@ -283,3 +283,4 @@ cd website
 cd projects
 cd project
 cd ..
+ls --color=auto
