@@ -350,3 +350,19 @@ touch freeCodeCamp.svg
 ls --color=auto
 mv freeCodeCamp.svg client/assets/icons
 find
+cd client
+cd assets
+mkdir fonts
+ls --color=auto
+rm fonts
+touch fonts
+ls --color=auto
+rm icaons
+ls --color=auto
+rmdir fonts
+ls --color=auto
+mkdir fonts
+rmdir fonts
+mkdir client/assets/fonts
+cd ../..
+mkdir client/assets/fonts
