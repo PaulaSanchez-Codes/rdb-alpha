@@ -190,3 +190,4 @@ ls --color=auto
 mv src styles.css
 ls --color=auto
 mv styles.css client/src
+find
