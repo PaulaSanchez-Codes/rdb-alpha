@@ -226,3 +226,4 @@ cd ../../..
 ls --color=auto
 cd iamges
 cd images
+ls --color=auto
