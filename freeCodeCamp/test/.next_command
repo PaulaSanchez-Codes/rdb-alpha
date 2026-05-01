@@ -334,3 +334,18 @@ ls --color=auto
 find
 ls --color=auto
 mv CodeRoad.svg client/assets/icons
+mv freeCodeCamp.svg client/assets/icaons
+cd client
+cd assets
+cd icaons
+cd icons
+ls --color=auto
+cd ..
+ls --color=auto
+cd ..
+ls --color=auto
+cd ..
+ls --color=auto
+touch freeCodeCamp.svg
+ls --color=auto
+mv freeCodeCamp.svg client/assets/icons
