@@ -199,3 +199,6 @@ find -name src
 find website
 find
 cd client
+mkdir ssets
+ls --color=auto
+mv ssets assets
