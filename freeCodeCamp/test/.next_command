@@ -223,3 +223,6 @@ cd images
 cd assets
 cd images
 cd ../../..
+ls --color=auto
+cd iamges
+cd images
