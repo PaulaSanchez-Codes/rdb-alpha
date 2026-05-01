@@ -329,3 +329,6 @@ cd ..
 cd ..
 mkdir client/assets/icons
 mv CodeAlly.svg client/assets/icons
+find -name website
+ls --color=auto
+find
